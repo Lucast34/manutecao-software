@@ -3,3 +3,5 @@
 categoria = str(input("Digite seu categoria >> "))
 
 print(f'Categoria: {categoria}')
+
+print(type(categoria))
